@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url("https://unpkg.com/papercss@1.9.2/dist/paper.css") layer(csspaper);
+
+        form:has(input:invalid) {
+            border-color: var(--danger);
+        }
+
+
+        /* Demo style */
+        body {
+             cursor: pointer;
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+            background-color: #f6eee3;
+            opacity: 1;
+            background-size: 20px 20px;
+            overflow: hidden;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-image: url(https://i.pinimg.com/736x/14/90/1a/14901a67a0587b2ab828d4058ccc5407.jpg);
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url(https://i.pinimg.com/736x/14/90/1a/14901a67a0587b2ab828d4058ccc5407.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            filter: blur(2px);
+            transform: scale(1.1);
+            z-index: -1;
+        }
+
+        .card {
+            background-color: #f5f5f5;
+            width: 520px;
+            max-width: 90vw;
+            border-radius: 20px;
+        }
+        .btn-block{ 
+            background-color: #79C4E2;
+            font-size: 25px;
+           
+          
+        }
+    </style>
+</head>
+
+<body>
+    <form class="card shadow shadow-large shadow-hover">
+        <div class="card-header">Sign In</div>
+        <div class="card-body">
+            <div class="form-group">
+                <input class="input-block" type="text" placeholder="Username" id="email" minlength="2">
+            </div>
+            <div class="form-group">
+                <input class="input-block" type="password" placeholder="Password" id="password" minlength="4">
+            </div>
+            <p id="errorMsg"></p>
+            <button type="button" id="loginBtn" class="btn-block background-secondary">Login</button>
+        </div>
+    </form>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
